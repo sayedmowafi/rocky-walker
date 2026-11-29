@@ -38,6 +38,7 @@ def run(_context: str):
     M3, NAF, NT = mm("m3_clear"), mm("m3_nut_af"), mm("m3_nut_t")
     M4, NAF4, NT4 = mm("m4_clear"), mm("m4_nut_af"), mm("m4_nut_t")  # servo ear screws
     BOD, BID, BW = mm("bearing_od"), mm("bearing_id"), mm("bearing_w")
+    BPK = (BOD + mm("bearing_fit")) / 2  # printed bearing pocket radius (snug press fit)
     HD, HT, HBC = mm("horn_d"), mm("horn_t"), mm("horn_bolt_circle")
     HSC = mm("horn_screw_clear")
     HTOP = mm("horn_top_h")  # the printed arm sits on the horn disc's top face
@@ -250,7 +251,7 @@ def run(_context: str):
         box(0, cr_x1, -HUB, cr_y1, bot_z0, bot_z1),  # stays below the femur servo's ears
         box(cr_x0, cr_x1, cr_y0, cr_y1, bot_z0, bot_z1),
     )
-    cut(bot_arm, cyl((0, 0, bot_z1 - BW), (0, 0, bot_z1 + 1), BOD / 2))
+    cut(bot_arm, cyl((0, 0, bot_z1 - BW), (0, 0, bot_z1 + 1), BPK))
     cut(bot_arm, cyl((0, 0, bot_z0 - 1), (0, 0, bot_z1), HEAD_R))  # pivot screw head recess
     column = box(cr_x0, cr_x0 + WALL, cr_y0, cr_y1, bot_z0, top_z1)
     # femur servo pocket must stay clear in the column/arms region
@@ -276,7 +277,7 @@ def run(_context: str):
             cyl((axis_x, idl_y0, 0), (axis_x, idl_y1, 0), HUB),
             box(axis_x, axis_x + length, idl_y0, idl_y1, -half_w, half_w),
         )
-        cut(idl_arm, cyl((axis_x, idl_y1 - BW, 0), (axis_x, idl_y1 + 1, 0), BOD / 2))
+        cut(idl_arm, cyl((axis_x, idl_y1 - BW, 0), (axis_x, idl_y1 + 1, 0), BPK))
         cut(idl_arm, cyl((axis_x, idl_y0 - 1, 0), (axis_x, idl_y1, 0), HEAD_R))  # screw head recess
         for arm in (horn_arm, idl_arm):  # trim the round hubs flush with the arm faces: the part
             for zz in (half_w, -half_w - 30):  # then lies flat on the bed with nothing hanging

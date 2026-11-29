@@ -52,6 +52,7 @@
   },
   "limit_sweep": {},
   "params_snapshot": {
+    "bearing_fit": 0.25,
     "bearing_id": 3.0,
     "bearing_od": 10.0,
     "bearing_w": 4.0,
@@ -104,7 +105,7 @@
         35.57,
         64.4
       ],
-      "volume_mm3": 34642.0
+      "volume_mm3": 34626.1
     },
     "Femur": {
       "bbox_mm": [
@@ -112,7 +113,7 @@
         60.3,
         20.0
       ],
-      "volume_mm3": 11410.6
+      "volume_mm3": 11394.7
     },
     "FemurCradle": {
       "bbox_mm": [
@@ -136,7 +137,7 @@
         60.3,
         56.59
       ],
-      "volume_mm3": 31369.3
+      "volume_mm3": 31353.4
     }
   },
   "stance_deg": {

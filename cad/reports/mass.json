@@ -31,6 +31,7 @@
   "legs": 5,
   "misc_kg": 0.06,
   "params_snapshot": {
+    "bearing_fit": 0.25,
     "bearing_id": 3.0,
     "bearing_od": 10.0,
     "bearing_w": 4.0,
@@ -135,29 +136,29 @@
   "segments": {
     "coxa": {
       "com_mm": [
-        34.1,
+        34.11,
         -1.86,
-        -7.64
+        -7.63
       ],
       "kg": 0.0888
     },
     "femur": {
       "com_mm": [
-        50.03,
-        -0.32,
+        50.04,
+        -0.31,
         0.0
       ],
       "kg": 0.088
     },
     "tibia": {
       "com_mm": [
-        32.41,
-        3.57,
+        32.42,
+        3.58,
         0.0
       ],
-      "kg": 0.0331
+      "kg": 0.033
     }
   },
   "torso_kg": 1.1133,
-  "total_kg": 2.1628
+  "total_kg": 2.1623
 }

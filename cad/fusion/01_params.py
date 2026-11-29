@@ -55,6 +55,7 @@ PARAMS = [
     ("bearing_od", "10 mm", "mm", "623ZZ outer diameter"),
     ("bearing_id", "3 mm", "mm", "623ZZ bore"),
     ("bearing_w", "4 mm", "mm", "623ZZ width"),
+    ("bearing_fit", "0.25 mm", "mm", "added to the printed bearing pocket diameter (PLA holes print ~0.2 small; 10.0 would not take the bearing)"),
     ("horn_d", "20 mm", "mm", "round aluminium 25T horn diameter"),
     ("horn_t", "2.5 mm", "mm", "horn plate thickness"),
     ("horn_top_h", "8.45 mm", "mm", "aluminium horn disc top above the servo case top (47.0 base-to-disc-top measured - servo_h)"),

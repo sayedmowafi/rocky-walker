@@ -12,6 +12,7 @@
     "leg_origin_x": 100.0
   },
   "params": {
+    "bearing_fit": 0.25,
     "bearing_id": 3.0,
     "bearing_od": 10.0,
     "bearing_w": 4.0,
