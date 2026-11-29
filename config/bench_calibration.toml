@@ -1,0 +1,26 @@
+# Bench leg calibration: servo pulse <-> joint angle, measured on the real leg (2026-11-29).
+#
+#   pulse_us = centre_us + direction * us_per_deg * angle_deg
+#
+# Angles follow rocky.kinematics.leg: coxa + turns the foot to the leg's left (seen from behind,
+# looking out along the leg); femur + lifts the femur above level; tibia is measured from the
+# femur line, negative = bent down (stance is about -98 deg).
+
+[coxa]          # PCA9685 channel 0
+channel = 0
+direction = -1  # 1350 us swung the leg to the left (+ angle)
+centre_us = 1500   # TODO: pulse with the leg pointing straight out
+us_per_deg = 11.1  # TODO: measure (MG996R nominal: 2000 us span for 180 deg)
+
+[femur]         # channel 1
+channel = 1
+direction = 1   # 1350 us lowered the femur (- angle)
+centre_us = 1500   # TODO: pulse with the femur level
+us_per_deg = 11.1
+
+[tibia]         # channel 2
+channel = 2
+direction = -1  # 1350 us straightened the knee (toward 0 deg = + direction)
+centre_us = 1500   # TODO: pulse at the reference angle below
+centre_deg = -90.0 # reference: tibia hanging straight down with the femur level
+us_per_deg = 11.1

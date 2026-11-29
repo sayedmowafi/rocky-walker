@@ -147,6 +147,11 @@ def main() -> int:
     ap.add_argument(
         "--wide", action="store_true", help="allow 1000-2000 us (past the checked range)"
     )
+    ap.add_argument(
+        "--hold",
+        action="store_true",
+        help="on quit, leave the servos holding (the board keeps pulsing); run again to go limp",
+    )
     a = ap.parse_args()
     board = PCA9685(addr=a.addr)
     lo, hi = (1000, 2000) if a.wide else (1200, 1800)
@@ -162,9 +167,12 @@ def main() -> int:
     except (KeyboardInterrupt, EOFError):
         print()
     finally:
-        board.all_off()
+        if a.hold:
+            print("holding " + bench.run("s") + "  (run this tool again to go limp)")
+        else:
+            board.all_off()
+            print("all limp, bye")
         board.close()
-        print("all limp, bye")
     return 0
 
 

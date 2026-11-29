@@ -30,6 +30,17 @@ each joint can swing equally both ways.
    While it holds, press a horn onto its spline and tighten the horn's centre screw. Send `o`.
 2. Do the same with **servo 3** (knee) before it goes in the cradle.
 
+**Where each joint sits at centre** (1500 µs):
+- hip yaw: the leg points straight out;
+- hip lift: the femur is level;
+- knee: the tibia hangs about 80° below the femur.
+
+Fit each horn so the joint is in this pose while its servo holds centre.
+
+| Side | Top | Overview |
+|---|---|---|
+| ![Centre pose, side](media/centre-side.png) | ![Centre pose, top](media/centre-top.png) | ![Centre pose](media/centre-iso.png) |
+
 ## Step 1: Knee servo into the femur cradle
 
 ![Knee servo into the cradle](media/p2-02-knee-servo.png)
