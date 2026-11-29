@@ -45,14 +45,14 @@
     "fit_clearance": 0.3,
     "horn_bolt_circle": 13.8,
     "horn_d": 20.0,
-    "horn_screw_clear": 3.6,
+    "horn_screw_clear": 3.8,
     "horn_t": 2.5,
     "horn_top_h": 8.45,
-    "m3_clear": 3.4,
+    "m3_clear": 3.7,
     "m3_nut_af": 5.6,
     "m3_nut_t": 2.6,
-    "m3_pilot": 2.5,
-    "m4_clear": 4.4,
+    "m3_pilot": 2.7,
+    "m4_clear": 4.6,
     "m4_nut_af": 7.2,
     "m4_nut_t": 3.4,
     "m4_pilot": 3.7,
@@ -111,19 +111,19 @@
     "BatteryHatch": 0.0074,
     "CarapaceCap": 0.0085,
     "CarapaceRing": 0.0066,
-    "Carapace_1": 0.0201,
+    "Carapace_1": 0.02,
     "Carapace_2": 0.0199,
     "Carapace_3": 0.0199,
     "Carapace_4": 0.0196,
     "Carapace_5": 0.0199,
-    "ChassisTop": 0.0509,
+    "ChassisTop": 0.0508,
     "ChassisTub_1": 0.0304,
     "ChassisTub_2": 0.0318,
     "ChassisTub_3": 0.0311,
-    "ChassisTub_4": 0.0305,
+    "ChassisTub_4": 0.0304,
     "ChassisTub_5": 0.0321,
-    "Coxa": 0.0258,
-    "Femur": 0.0085,
+    "Coxa": 0.0257,
+    "Femur": 0.0084,
     "FemurCradle": 0.0165,
     "FootCap": 0.0017,
     "RockFace_1": 0.0031,
@@ -138,13 +138,13 @@
       "com_mm": [
         34.11,
         -1.86,
-        -7.63
+        -7.64
       ],
-      "kg": 0.0888
+      "kg": 0.0887
     },
     "femur": {
       "com_mm": [
-        50.04,
+        50.05,
         -0.31,
         0.0
       ],
@@ -152,13 +152,13 @@
     },
     "tibia": {
       "com_mm": [
-        32.42,
-        3.58,
+        32.44,
+        3.57,
         0.0
       ],
       "kg": 0.033
     }
   },
-  "torso_kg": 1.1133,
-  "total_kg": 2.1623
+  "torso_kg": 1.1131,
+  "total_kg": 2.1616
 }

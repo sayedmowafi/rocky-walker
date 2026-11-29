@@ -44,14 +44,14 @@ PARAMS = [
     ("servo_lead_stiff", "8 mm", "mm", "cable stays straight this far beyond the block before it can bend"),
     ("fit_clearance", "0.3 mm", "mm", "added to pockets; tune with the fit coupon"),
     ("wall", "3 mm", "mm", "minimum printed wall"),
-    ("m3_clear", "3.4 mm", "mm", "M3 clearance hole"),
+    ("m3_clear", "3.7 mm", "mm", "M3 clearance hole (3.4 printed too tight for M3 to pass freely)"),
     ("m3_nut_af", "5.6 mm", "mm", "M3 nut across flats (+clearance)"),
     ("m3_nut_t", "2.6 mm", "mm", "M3 nut thickness (+clearance)"),
-    ("m4_clear", "4.4 mm", "mm", "M4 clearance hole (servo ear screws)"),
+    ("m4_clear", "4.6 mm", "mm", "M4 clearance hole (body top plate ear screws)"),
     ("m4_nut_af", "7.2 mm", "mm", "M4 nut across flats (+clearance)"),
     ("m4_nut_t", "3.4 mm", "mm", "M4 nut thickness (+clearance)"),
     ("m4_pilot", "3.7 mm", "mm", "M4 self-tapping pilot hole in printed plastic (3.4 printed too tight in PLA)"),
-    ("m3_pilot", "2.5 mm", "mm", "M3 self-tapping pilot hole in printed plastic (idler screws)"),
+    ("m3_pilot", "2.7 mm", "mm", "M3 self-tapping pilot hole in printed plastic (idler and fork screws; 2.5 needed forcing)"),
     ("bearing_od", "10 mm", "mm", "623ZZ outer diameter"),
     ("bearing_id", "3 mm", "mm", "623ZZ bore"),
     ("bearing_w", "4 mm", "mm", "623ZZ width"),
@@ -60,7 +60,7 @@ PARAMS = [
     ("horn_t", "2.5 mm", "mm", "horn plate thickness"),
     ("horn_top_h", "8.45 mm", "mm", "aluminium horn disc top above the servo case top (47.0 base-to-disc-top measured - servo_h)"),
     ("horn_bolt_circle", "13.8 mm", "mm", "horn M3 bolt-circle diameter, centre to centre (from edge readings 11.3 across, 7.3 adjacent)"),
-    ("horn_screw_clear", "3.6 mm", "mm", "horn screw hole in printed arms (PETG holes print ~0.2 mm small)"),
+    ("horn_screw_clear", "3.8 mm", "mm", "horn screw hole in printed arms (PLA holes print ~0.2 mm small)"),
 ]
 
 

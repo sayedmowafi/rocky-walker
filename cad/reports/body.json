@@ -42,7 +42,7 @@
         85.75,
         3.0
       ],
-      "volume_mm3": 10013.1
+      "volume_mm3": 10009.4
     },
     "CarapaceCap": {
       "bbox_mm": [
@@ -58,7 +58,7 @@
         72.28,
         3.5
       ],
-      "volume_mm3": 8825.6
+      "volume_mm3": 8810.4
     },
     "Carapace_1": {
       "bbox_mm": [
@@ -66,7 +66,7 @@
         118.49,
         25.0
       ],
-      "volume_mm3": 26957.1
+      "volume_mm3": 26948.7
     },
     "Carapace_2": {
       "bbox_mm": [
@@ -74,7 +74,7 @@
         104.99,
         25.0
       ],
-      "volume_mm3": 26712.9
+      "volume_mm3": 26704.5
     },
     "Carapace_3": {
       "bbox_mm": [
@@ -82,7 +82,7 @@
         95.86,
         25.0
       ],
-      "volume_mm3": 26796.8
+      "volume_mm3": 26788.4
     },
     "Carapace_4": {
       "bbox_mm": [
@@ -90,7 +90,7 @@
         95.86,
         25.0
       ],
-      "volume_mm3": 26303.3
+      "volume_mm3": 26295.0
     },
     "Carapace_5": {
       "bbox_mm": [
@@ -98,7 +98,7 @@
         105.19,
         25.0
       ],
-      "volume_mm3": 26704.5
+      "volume_mm3": 26696.2
     },
     "ChassisTop": {
       "bbox_mm": [
@@ -106,7 +106,7 @@
         174.0,
         31.0
       ],
-      "volume_mm3": 68374.5
+      "volume_mm3": 68324.3
     },
     "ChassisTub_1": {
       "bbox_mm": [
@@ -114,7 +114,7 @@
         123.08,
         55.3
       ],
-      "volume_mm3": 40870.9
+      "volume_mm3": 40861.8
     },
     "ChassisTub_2": {
       "bbox_mm": [
@@ -122,7 +122,7 @@
         105.18,
         55.3
       ],
-      "volume_mm3": 42720.1
+      "volume_mm3": 42711.0
     },
     "ChassisTub_3": {
       "bbox_mm": [
@@ -130,7 +130,7 @@
         137.58,
         55.3
       ],
-      "volume_mm3": 41773.0
+      "volume_mm3": 41764.0
     },
     "ChassisTub_4": {
       "bbox_mm": [
@@ -138,7 +138,7 @@
         98.3,
         55.3
       ],
-      "volume_mm3": 40931.6
+      "volume_mm3": 40922.6
     },
     "ChassisTub_5": {
       "bbox_mm": [
@@ -146,7 +146,7 @@
         115.17,
         55.3
       ],
-      "volume_mm3": 43104.0
+      "volume_mm3": 43094.9
     },
     "RockFace_1": {
       "bbox_mm": [
@@ -154,7 +154,7 @@
         68.19,
         26.86
       ],
-      "volume_mm3": 4202.9
+      "volume_mm3": 4191.9
     },
     "RockFace_2": {
       "bbox_mm": [
@@ -162,7 +162,7 @@
         27.38,
         25.26
       ],
-      "volume_mm3": 4068.7
+      "volume_mm3": 4057.7
     },
     "RockFace_3": {
       "bbox_mm": [
@@ -170,7 +170,7 @@
         81.99,
         24.1
       ],
-      "volume_mm3": 4074.9
+      "volume_mm3": 4063.9
     },
     "RockFace_4": {
       "bbox_mm": [
@@ -178,7 +178,7 @@
         28.42,
         24.8
       ],
-      "volume_mm3": 4434.0
+      "volume_mm3": 4423.0
     },
     "RockFace_5": {
       "bbox_mm": [
@@ -186,7 +186,7 @@
         66.78,
         26.09
       ],
-      "volume_mm3": 4419.4
+      "volume_mm3": 4408.4
     }
   }
 }
