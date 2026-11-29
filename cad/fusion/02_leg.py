@@ -301,40 +301,30 @@ def run(_context: str):
     femur_cradle = kc
 
     # ---------- tibia ----------
-    # A flat-sided blade (z +-10, like the arms) that tapers in y to a rounded foot: the whole
-    # tibia lies flat on its side to print, with nothing hanging.
-    TW_ = 10.0
-    t_horn, t_idl = driven_arms(knee_x, 38.0, TW_)
-    t_bridge = box(knee_x + 30, knee_x + 42, idl_y0, arm_y1, -TW_, TW_)
+    # Round tapered spike + ball foot (the look we want). Printed lying on its side it needs
+    # support under the spike: use PETG for the support interface (it peels cleanly off PLA).
+    t_horn, t_idl = driven_arms(knee_x, 38.0, 10.0)
+    t_bridge = box(knee_x + 30, knee_x + 42, idl_y0, arm_y1, -10, 10)
     tip_r = 6.0
-    CAP_T, CAP_FIT, CAP_LEN = 2.5, 0.15, 14.0  # TPU foot boot: wall, fit gap, sleeve length
-    tip_x = knee_x + LT - tip_r - CAP_T  # printed tip sits CAP_T short; the boot restores LT
-    x0, w0 = knee_x + 36, 10.0  # blade root (inside the bridge) and its half-width
+    CAP_T, CAP_FIT, CAP_LEN = 2.5, 0.15, 14.0  # TPU foot cap: wall, fit gap, sleeve length
+    tip_x = knee_x + LT - tip_r - CAP_T  # printed tip sits CAP_T short; the cap restores LT
+    spine = cone((knee_x + 36, 0, 0), 10.0, (tip_x, 0, 0), tip_r)
+    foot = sphere((tip_x, 0, 0), tip_r)
+    tibia = uni(t_horn, t_idl, t_bridge, spine, foot)
 
-    def blade(grow, z_half, x_start):
-        """The tapered blade + rounded foot, grown by `grow` in x/y (for the boot)."""
-        import math
+    def spine_r(x):  # radius of the tibia cone at x
+        return 10.0 + (tip_r - 10.0) * (x - (knee_x + 36)) / (tip_x - (knee_x + 36))
 
-        ang = math.atan2(tip_r - w0, tip_x - x0)
-        b = box(x_start, tip_x, -w0 - grow - 5, w0 + grow + 5, -z_half, z_half)
-        for side in (1, -1):  # cut the two tapered faces
-            org = (x0, side * (w0 + grow), 0)
-            xd = (math.cos(ang), side * math.sin(ang), 0)
-            slab = box(-60, 200, 0, 60, -40, 40) if side == 1 else box(-60, 200, -60, 0, -40, 40)
-            cut(b, place(slab, org, (0, 0, 1), xd))
-        return uni(b, cyl((tip_x, 0, -z_half), (tip_x, 0, z_half), tip_r + grow))
-
-    def blade_w(x):  # blade half-width at x
-        return w0 + (tip_r - w0) * (x - x0) / (tip_x - x0)
-
-    tibia = uni(t_horn, t_idl, t_bridge, blade(0.0, TW_, x0))
     cap_x0 = tip_x - CAP_LEN
-    cap = blade(CAP_T, TW_ + CAP_T, cap_x0)
-    cut(cap, blade(CAP_FIT, TW_ + CAP_FIT, cap_x0 - 5))
-    for k in range(3):  # grip ribs across the sole
-        gx = tip_x - 2.0 - 3.0 * k
-        cut(cap, box(gx - 0.5, gx + 0.5, -40, 40, TW_ + CAP_T - 0.6, TW_ + CAP_T + 1))
-        cut(cap, box(gx - 0.5, gx + 0.5, -40, 40, -TW_ - CAP_T - 1, -TW_ - CAP_T + 0.6))
+    cap = uni(sphere((tip_x, 0, 0), tip_r + CAP_T),
+              cone((cap_x0, 0, 0), spine_r(cap_x0) + CAP_T, (tip_x, 0, 0), tip_r + CAP_T))
+    cut(cap, sphere((tip_x, 0, 0), tip_r + CAP_FIT),
+        cone((cap_x0 - 1, 0, 0), spine_r(cap_x0 - 1) + CAP_FIT, (tip_x, 0, 0), tip_r + CAP_FIT))
+    for k in range(4):  # grip ribs on the sleeve
+        x = tip_x - 3 - 3 * k
+        groove = cyl((x - 0.4, 0, 0), (x + 0.4, 0, 0), spine_r(x) + CAP_T + 1)
+        cut(groove, cyl((x - 0.5, 0, 0), (x + 0.5, 0, 0), spine_r(x) + CAP_T - 0.6))
+        cut(cap, groove)
 
     # ---------- bench mount (stands in for the body on the bench) ----------
     # The hip-yaw servo's pocket exactly as the body will hold it, plus a tail that clamps to a

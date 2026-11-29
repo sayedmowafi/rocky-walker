@@ -107,10 +107,13 @@ The femur is two printed parts, so both print flat with no supports:
    the tibia should hang about 80° below the femur line: mid-travel of the knee's −135° to −20°
    range.
 3. **Idler screw:** M3 × 8 + 2 washers into the femur cradle's floor, same as above.
-4. **TPU foot boot (4)** pushes over the rounded foot once you've printed it in TPU. Until then,
+4. **TPU foot cap (4)** pushes over the ball foot once you've printed it in TPU. Until then,
    run the bare foot on the bench.
 
-The tibia is a flat-sided blade so it prints lying flat; the rounded end is the foot.
+The tibia is a round tapered spike with a ball foot. It prints lying on its side, so the spike
+needs supports: use PETG for the support **interface** only (Support → Filament for supports →
+Support/raft interface = PETG, top Z distance 0). PETG doesn't bond to PLA, so it peels off
+clean. The femur parts print with no supports.
 
 ## 4. Done
 

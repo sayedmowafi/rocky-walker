@@ -124,13 +124,13 @@
     "Coxa": 0.0258,
     "Femur": 0.0085,
     "FemurCradle": 0.0165,
-    "FootCap": 0.003,
+    "FootCap": 0.0017,
     "RockFace_1": 0.0031,
     "RockFace_2": 0.003,
     "RockFace_3": 0.003,
     "RockFace_4": 0.0033,
     "RockFace_5": 0.0033,
-    "Tibia": 0.0282
+    "Tibia": 0.0233
   },
   "segments": {
     "coxa": {
@@ -151,13 +151,13 @@
     },
     "tibia": {
       "com_mm": [
-        39.07,
-        3.01,
-        -0.0
+        32.41,
+        3.57,
+        0.0
       ],
-      "kg": 0.0392
+      "kg": 0.0331
     }
   },
   "torso_kg": 1.1133,
-  "total_kg": 2.1933
+  "total_kg": 2.1628
 }
