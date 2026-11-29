@@ -77,6 +77,8 @@ Step-by-step with pictures: [print1-hip.md](print1-hip.md).
 
 ## 2. Femur (print 2)
 
+Step-by-step with pictures: [print2-femur-tibia.md](print2-femur-tibia.md).
+
 ![Femur, exploded](media/02-femur.png)
 
 The femur is two printed parts, so both print flat with no supports:
