@@ -15,8 +15,8 @@ us_per_deg = 11.1  # TODO: measure (MG996R nominal: 2000 us span for 180 deg)
 [femur]         # channel 1
 channel = 1
 direction = 1   # 1350 us lowered the femur (- angle)
-centre_us = 1500   # TODO: pulse with the femur level
-us_per_deg = 11.1
+centre_us = 1500   # horns re-seated 2026-11-29 so the femur sits about level here; fine-tune
+us_per_deg = 10.5  # measured: 1500 -> 1700 us moved the femur 19 deg (phone level)
 
 [tibia]         # channel 2
 channel = 2
