@@ -4,20 +4,23 @@ Everything Rocky is made of: what it is, how many, where it goes, and how it con
 Prices are what the owner actually paid (AED, November 2026, UAE). A rebuilder elsewhere will pay
 different prices, but the parts are all common.
 
-**Status key:** ✅ have · 📦 ordered · ⏳ back-ordered · ❓ check you have it
+**Status key:** ✅ have · 📦 ordered · 🛒 being ordered · ⏳ back-ordered · ❓ check you have it
 
 ## 1. Motion
 
 | # | Part | Qty | Where it goes | Status | Paid (AED) |
 |---|---|---|---|---|---|
 | 1 | MG996R servo, Reland Sun | 10 | Hip-yaw (coxa) ×5 and hip-lift (femur) ×5, the high-load joints | 📦 | 217.50 |
-| 2 | MG996R servo, Beffkkip (2-pack) | 2 packs = 4 | Knees ×4 | 📦 | 64.00 |
+| 2 | MG996R servo, Beffkkip (2-pack) | 2 packs = 4 | None: all 4 faulty, returned ([test log](servo-test-log.md)) | ❌ returned | 64.00 |
+| 2b | MG996R servo, second order | 9 | Knees ×4, 5 spares | 🛒 | — |
 | 3 | MG996R servo (local shop) | 1 | Knee ×1 | 📦 | 21.00 |
 | 4 | 25T aluminium round disc horn (5-pack) | 3 packs = 15 | One per servo; the printed brackets bolt to these | 📦 | 59.70 |
 | 5 | 623ZZ bearing, 3 × 10 × 4 mm (24-pack) | 15 used, 9 spare | Idler pivot opposite each servo spline | 📦 | 30.44 |
 | 6 | PCA9685 16-channel PWM board | 1 | Servo signals from the Pi over I²C (channels 0–14) | 📦 | 28.00 |
+| 6b | 3-pin servo extension leads, male to female, WMYCONGCONG (25 pcs: 5 lengths × 5) | up to 15 | Servo leads that don't reach their distribution board | 🛒 | 42.63 (listed) |
 
-Spare servos: none in this order. Spares come from a friend; buy 2 more when stock returns.
+Servo count: 11 good ones in hand (10 Reland Sun + 1 local shop). The 9 being ordered make 20: 15 for
+the robot and 5 spares, bought together because shipping is international.
 
 ## 2. Power
 
@@ -40,8 +43,8 @@ Spare servos: none in this order. Spares come from a friend; buy 2 more when sto
 |---|---|---|---|---|---|
 | 17 | Raspberry Pi 5 (16 GB) | 1 | On the deck under the carapace | ✅ | — |
 | 18 | Raspberry Pi Camera Module 3 (standard) | 1 | Camera tab at the front deck edge (legs 0–1) | ✅ | — |
-| 19 | Seeed **ReSpeaker Lite**, USB 2-mic array (XU316) | 1 | Microphone + speaker driver; USB to the Pi | ⏳ | ≈ 91 ($24.90) |
-| 20 | Seeed Mono Enclosed Speaker, 4 Ω 5 W | 1 | Plugs into the ReSpeaker Lite's SPK connector | ⏳ | ≈ 7 ($2.00) |
+| 19 | Seeed **ReSpeaker Lite**, USB 2-mic array (XU316) | 1 | Microphone + speaker driver; USB to the Pi | ✅ | ≈ 91 ($24.90) |
+| 20 | Seeed Mono Enclosed Speaker, 4 Ω 5 W | 1 | Plugs into the ReSpeaker Lite's SPK connector | ✅ | ≈ 7 ($2.00) |
 | — | Seeed shipping (import duties not included) | — | — | — | ≈ 17 ($4.74) |
 
 ## 4. Build materials (already owned)
@@ -77,7 +80,7 @@ Spare servos: none in this order. Spares come from a friend; buy 2 more when sto
 | ESP32 boards | Kept as the fallback if motion ever moves off the Pi |
 | Jumper wires | Replaced by JST-XH and soldered connections (see §7) |
 
-**Spent on Rocky so far: ≈ AED 1,067 (≈ US $290)**, plus Seeed import duty. Not counted: the Pi, the camera and parts already owned.
+**Spent on Rocky so far: ≈ AED 1,067 (≈ US $290)**, plus Seeed import duty. Not counted: the 9 extra servos and the extension leads (being ordered), any refund for the returned servos, the Pi, the camera and parts already owned.
 
 ## 7. Connections: no jumper wires anywhere
 

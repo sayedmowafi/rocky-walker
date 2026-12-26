@@ -29,4 +29,5 @@ Best ten (smoothest, quietest) go to the hips (coxa, femur). The rest go to the 
 - **Beffkkip (#11–#14): 4/4 faulty.** Every one jams at the same position (#11 and #12 under power, #13 and #14 by hand, out of the box): a defective batch or design. All four returned.
 - **Besomi #15: good** (slow sweep + full-range jumps clean). **11 good servos in total.**
 - **Still needed:** 4 knee servos + 2 spares (Reland Sun, since all 10 were perfect).
+  *Update 2026-12-26:* 9 more are being ordered: 4 knees + 5 spares. Test each one here on arrival.
 - **Lesson for rebuilders:** before testing a new servo under power, turn the output shaft gently by hand through its range. A dead spot means a damaged gear, and powering it only makes it worse.
