@@ -19,7 +19,6 @@ Pulses are kept inside a safe window (1200-1800 us, about +-45 degrees) unless y
 from __future__ import annotations
 
 import argparse
-import fcntl
 import os
 import sys
 import time
@@ -46,6 +45,8 @@ class PCA9685:
         self._fd = None
         self._write = write
         if write is None:
+            import fcntl  # Linux/macOS only; imported here so the tests also run on Windows
+
             self._fd = os.open(f"/dev/i2c-{bus}", os.O_RDWR)
             fcntl.ioctl(self._fd, I2C_SLAVE, addr)
             self._write = lambda data: os.write(self._fd, bytes(data))
