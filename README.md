@@ -4,6 +4,8 @@ An open-source, five-legged walking robot inspired by Rocky from *Project Hail M
 
 Rocky Walker has five legs spread evenly around a round, rock-like carapace, and **no front**. It's meant to walk in any direction and turn in place, like the character. The brain is a Raspberry Pi 5 driving 15 cheap MG996R servos through a PCA9685 board. Every structural part is 3D printed (PLA or PETG) and fits a 180 × 180 mm print bed. The goal is a robot that other people can actually afford to rebuild: about **US $290** for everything, including a spare battery, the charger and the voice hardware, but not the Pi and camera. See the [component list](docs/bom.md).
 
+**[See Rocky in 3D](https://rocky.sayedmowafi.dev)**: drive it around, play its moves, change its colours, and look at two design ideas we're trying out, enclosed legs and a first aid box on top. The code is in [`web/`](web/).
+
 ## Status
 
 **Parts are in and the first hip is printed.** Every servo has been bench-tested, the CAD is corrected to caliper measurements, the leg prints without supports, and the body is now wide and flat, all in black. See [build log #3](docs/build-log/2026-11-27-03-real-parts-and-wide-body.md).
